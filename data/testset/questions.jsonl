@@ -1,0 +1,5 @@
+{"question":"企业知识库支持哪些文档格式？","expected_keywords":["PDF","Markdown","TXT"],"expected_sources":["product_handbook.md"]}
+{"question":"Top-k 和相似度阈值有什么作用？","expected_keywords":["候选","过滤","幻觉"],"expected_sources":["product_handbook.md"]}
+{"question":"问答接口会返回哪些引用信息？","expected_keywords":["来源文件","页码","相似度"],"expected_sources":["product_handbook.md"]}
+{"question":"文档导入流程包括哪些步骤？","expected_keywords":["扫描","解析","切分","向量"],"expected_sources":["operation_guide.txt"]}
+{"question":"评测集关注哪些指标？","expected_keywords":["答案关键词","引用来源","响应时间"],"expected_sources":["operation_guide.txt"]}
